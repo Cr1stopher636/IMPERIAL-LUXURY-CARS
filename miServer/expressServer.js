@@ -23,7 +23,7 @@ app.use(express.static('..'));// Este lee JSON (para Postman o fetch)
 
 app.post('/formulario-login', (req, res) => {
     const { username, password } = req.body;
-
+    console.log('Datos de usuario: ');
     console.log('Usuario:', username);
     console.log('Contraseña:', password);
 
