@@ -101,7 +101,6 @@
  .new-account {
      text-align: center;
      margin: 15px;
-     color: rgb(204, 0, 0);
  }
 
  .container-login {
@@ -111,9 +110,7 @@
  }
 
 
-
-
- .user-container {
+ .first-container {
      background-color: rgb(168, 160, 150);
      margin: 15px;
      padding: 25px;
@@ -121,62 +118,18 @@
      transition: all 0.3s ease;
  }
 
- .user-container:hover {
+ .first-container:hover {
      background-color: rgb(93, 62, 62);
      transform: translateY(-8px);
      box-shadow: 0 10px 20px rgba(255, 255, 255, 0.4);
  }
 
-
-
- .password-container {
-     background-color: rgb(168, 160, 150);
-     margin: 15px;
-     padding: 25px;
-     border-radius: 10px;
-     transition: all 0.3s ease;
- }
-
- .password-container:hover {
-     background-color: rgb(93, 62, 62);
-     transform: translateY(-8px);
-     box-shadow: 0 10px 20px rgba(255, 255, 255, 0.4);
- }
 
  .remember-password {
      text-align: center;
      margin: 15px;
-     background-color: rgba(255, 255, 255, 0.4);
      border-radius: 10px;
  }
-
- .register-link {
-     text-align: center;
-     margin: 15px;
-     background-color: rgba(255, 255, 255, 0.4);
-     border-radius: 10px;
- }
-
- /* ol {
-     text-align: center;
-     margin: 40px;
-     color: white;
- }
-
- table {
-     margin: 10px;
-     color: white;
- } */
-
- /* table, th, td {
-      border: 1px solid white;
-}
-
-
- td {
-    padding: 10px;
- } */
-
 
 
  footer {
@@ -187,21 +140,16 @@
  }
 
 
-
-
  body {
      width: 100%;
      background-size: cover;
-     background-image: url(/public/assets/00fondo.login.jpg);
+     background-image: url(/public/assets/08-utopia.jpg);
      background-position: center;
      min-height: 100vh;
      background-repeat: no-repeat;
      min-width: max-content;
      display: block;
  }
-
-
-
 
 
  #form-login {
@@ -214,24 +162,20 @@
      background: transparent;
      border: 2px solid #ffffff;
      border-radius: 12px;
-     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
-     text-align: center;
+     box-shadow: 0 10px 25px rgba(132, 118, 118, 0.08);
      transition: all 0.3s ease;
 
      /* Generalmente los inputs se leen mejor alineados a la izquierda */
  }
 
  #form-login:hover {
-     background-color: black;
      transform: translateY(-8px);
      box-shadow: 0 10px 20px rgba(255, 255, 255, 0.4);
-
  }
 
- #form-login #login-button {
+ /* #form-login #login-button {
      margin: 55px;
-
- }
+ } */
 
  #form-login h2 {
      font-family: Verdana, Geneva, Tahoma, sans-serif;
@@ -239,22 +183,13 @@
  }
 
 
-
-
-
- #login-button {
-     border-radius: 15px;
-     border: 1px white inherit;
-     color: white;
-     font-family: monospace;
-     width: 100px;
-     height: 50px;
-     background-color: rgb(29, 72, 103);
-     transition: all 0.3s ease;
+ .login-content {
+     display: flex;
+     justify-content: center;
  }
 
- #login-button:hover {
-     background-color: black;
-     transform: translateY(-8px);
-     box-shadow: 0 10px 20px rgba(255, 255, 255, 0.4);
+ .login-content button {
+     width: 100px;
+     background-color: rgb(146, 131, 131);
+     border-radius: 10px;
  }

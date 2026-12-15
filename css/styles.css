@@ -541,7 +541,7 @@
     margin: 20px;
  }
 
- .imgPremium {
+ /* .imgPremium {
     width: 500px;
     height: auto;
     object-fit: cover;
@@ -554,7 +554,7 @@
  .imgPremium:hover {
     transform: translateY(-8px);
     box-shadow: 0 10px 20px rgba(255, 255, 255, 0.3);
- }
+ } */
 
  .barra-navegador {
     flex-direction: row;
