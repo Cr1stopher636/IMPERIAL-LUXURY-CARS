@@ -1,9 +1,9 @@
-import express from 'express';
-import path from 'node:path';
-import { fileURLToPath } from 'url';
+const express = require('express');
+const path = require('node:path');
+const { fileURLToPath } = require('url');
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename, 'IMPERIAL-LUXURY-CARS');
+// const __filename = fileURLToPath(import.meta.url);
+// const __dirname = path.dirname(__filename, 'IMPERIAL-LUXURY-CARS');
 
 
 const app = express();
@@ -30,9 +30,9 @@ app.post('/formulario-login', (req, res) => {
     res.sendFile(path.join(__dirname, '..', '01-index.html'));
 });
 
-app.post('/formulario-contacto', (req, res) => {
+app.get('/formulario-contacto', (req, res) => {
     // Como ya cambiamos los "name" en el HTML, esto coincidirá perfectamente
-    const { nombre, apellido, correo, telefono, mensaje } = req.body;
+    const { nombre, apellido, correo, telefono, mensaje } = req.query;
     console.log('\n');
 
     console.log('Datos recibidos del formulario contacto:'); 
@@ -50,7 +50,7 @@ app.post('/form-configurator', (req, res) => {
     const { modelo, exterior, interior, extras } = req.body;
 
     console.log('\n');
-     console.log('Datos recibidos del configurador:'); 
+    console.log('Datos recibidos del configurador:'); 
     console.log('Modelo:', modelo);
     console.log('Exterior:', exterior);
     console.log('Interior:', interior);
