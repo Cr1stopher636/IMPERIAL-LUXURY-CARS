@@ -25,7 +25,7 @@
 // init();
 
 
-// miPromise - Ejecución de promesas
+// // miPromise - Ejecución de promesas
 // .then(mensaje => {
 //     console.log(mensaje)
 // })
@@ -89,6 +89,19 @@
 // Sincrona
 // const data = fs.readFileSync('expressServer.js', 'utf8');
 // console.log('Estos son los datos sincronos 👍🏻', '\n', data);
+
+function init() {
+    const primerObjeto = {
+        'marca': 'bmw',
+        'nacionalidad': 'alemania',
+        'año': 2019
+    }
+    console.log(primerObjeto);
+}
+
+
+
+init();
 
 
 
