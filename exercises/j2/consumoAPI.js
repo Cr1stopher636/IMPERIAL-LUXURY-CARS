@@ -1,34 +1,58 @@
 // CONSUMIENDO UNA API con .then y catch
 
-fetch("http://localhost:3000/login")
-.then(res => res.json())
-.then(items => {
-    console.log(items)
-})
-
-.catch(err => {
-    console.error('Error al consumir la API');
-})
+fetch("http://localhost:3000/formulario-login")
 
 
 
 
-// .then(respuesta => {
-//     if (!respuesta.ok) throw new Error("Error en la respuesta del servidor");
-//     return respuesta.json();
+
+// function init() {
+//     const persona = {
+//         nombre: 'Andres',
+//         edad: 20,
+//         nacionalidad: 'mexicano',
+//     };
+//     console.log(typeof(JSON.stringify(persona)));
+// }
+
+// init();
+
+
+
+
+
+
+
+
+
+
+
+// .then(res => res.json())
+// .then(items => {
+//     console.log(items)
 // })
+
+// .catch(err => {
+//     console.error('Error al consumir la API');
+// })
+
 
 
 
 // CONSUMIENDO APIS CON ASYNC AWAIT
 
-// async function info() {
-//     const request = await fetch('http://localhost:3000/contacto')
-//     const files = await request.json()
-//     console.log(files);
+// async function init(username, password) {
+//     const request = await fetch('http://localhost:3000/formulario-login', {
+//         method: 'POST',
+//         headers: { 'Content-type': 'application/json' },
+//         body: JSON.stringify({ username, password }),
+//     });
+//     return { status: request.status, html: await request.text()};
 // }
 
-// info();
+// init('jorge', 'Mariano888').then(items => {
+//     console.log(items);
+// });
 
 
 
