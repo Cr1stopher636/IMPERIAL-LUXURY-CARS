@@ -1,8 +1,11 @@
 // const resultado = require('./archivo') 
 // console.log(resultado.usuario.edad);
 
-import { obtenerInfoSistema } from "./copy.mjs";
-obtenerInfoSistema();
+// const { obtenerInfoSistema } = require("./copy.js");
+// obtenerInfoSistema();
+
+const { init } = require('./archivo.js');
+init();
 
 
 

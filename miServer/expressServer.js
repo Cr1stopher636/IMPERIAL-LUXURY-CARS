@@ -2,6 +2,7 @@ const express = require('express');
 const path = require('node:path');
 const { fileURLToPath } = require('url');
 
+// Con Ecmascript
 // const __filename = fileURLToPath(import.meta.url);
 // const __dirname = path.dirname(__filename, 'IMPERIAL-LUXURY-CARS');
 

@@ -11,9 +11,9 @@
 // } = require('./fileSystem')
 
 
-import os from 'node:os';
+const os = require('node:os');
 
-export function obtenerInfoSistema() {
+function obtenerInfoSistema() {
     console.log("info del sistema operativo");
     console.log("----------->");
 
@@ -29,5 +29,5 @@ export function obtenerInfoSistema() {
     console.log("Tiempo encendido:", os.uptime() / 60 / 60);
 }
 
-
+module.exports = {obtenerInfoSistema};
 
