@@ -46,6 +46,10 @@ app.post('/formulario-login', (req, res) => {
 
 });
 
+app.get('/formulario-login', (req, res) => {
+    res.status(200).json('Estas en la ventana de login')
+});
+
 app.post('/formulario-contacto', (req, res) => {
     // Como ya cambiamos los "name" en el HTML, esto coincidirá perfectamente
 
