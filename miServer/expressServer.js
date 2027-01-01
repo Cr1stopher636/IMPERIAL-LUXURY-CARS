@@ -82,6 +82,12 @@ app.post('/form-configurator', (req, res) => {
     // Redirige a la página de agradecimiento
 });
 
+app.get('/api/usuarios', (req, res) => {
+    res.json({ ok: true, mensaje: 'Hola desde express pa.' })
+});
+
+
+
 
 
 app.listen(PORT, () => {
